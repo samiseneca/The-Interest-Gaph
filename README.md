@@ -7,6 +7,7 @@ A collection of AI skills for turning source material into batches of content.
 | Skill | What it does |
 | --- | --- |
 | [Gary](skills/gary/SKILL.md) | Turns one or more sources into a batch of content plans, publish-ready drafts, or finished media. You choose the batch size. |
+| [Contextualize](skills/contextualize/SKILL.md) | Adapts content to a platform and surface using audience context, format recommendations, and editorial guidance. |
 
 ## Use a skill in Codex
 
